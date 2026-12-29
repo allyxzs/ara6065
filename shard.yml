@@ -1,0 +1,10 @@
+name: ara6065
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Urban Water & Floods Curator — Home emergency-kit organizer (ARA 6065, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6065:
+    main: src/main.cr
